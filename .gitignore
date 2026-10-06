@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/input/*
+data/output/*
+!data/**/.gitkeep
+.cache/
+*.blend1
+setup.log
