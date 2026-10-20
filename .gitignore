@@ -7,3 +7,25 @@ data/output/*
 .cache/
 *.blend1
 setup.log
+# logs / scratch
+*.log
+scripts/mh/*.json
+scripts/mh/*.txt
+# scan data & large binaries (personal biometric data - never commit)
+*.ply
+*.glb
+*.gltf
+*.fbx
+*.obj
+*.mtl
+*.exr
+*.npz
+*.npy
+*.dna
+*.uasset
+*.png
+*.jpg
+*.tif
+*.tiff
+*.blend
+*.zip

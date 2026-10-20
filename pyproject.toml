@@ -9,6 +9,9 @@ dependencies = [
   "trimesh>=4.4",
   "numpy",
   "scipy",
+  "pillow",
+  "openexr>=3.3",
+  "matplotlib",
 ]
 
 [tool.uv.sources]
